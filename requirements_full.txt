@@ -1,0 +1,18 @@
+# Python 3.9+ recommended
+PyQt5>=5.15.10
+opencv-python>=4.8.0
+numpy>=1.23.0
+torch>=2.0.0
+torchvision>=0.15.0
+PyYAML>=6.0
+easydict>=1.10
+scipy>=1.10.0
+pandas>=2.0.0
+requests>=2.31.0
+tqdm>=4.66.0
+Pillow>=9.0.0
+matplotlib>=3.7.0
+seaborn>=0.13.0
+thop>=0.1.1.post2209072238
+typing-extensions>=4.8.0
+certifi>=2024.2.2
